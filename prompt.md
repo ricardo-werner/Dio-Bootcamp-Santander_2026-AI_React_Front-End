@@ -1,1 +1,0 @@
-# DIO - Bootcamp Santander 2026 - AI React Front-End
